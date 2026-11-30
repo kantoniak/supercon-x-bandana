@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50mm"
+   height="50mm"
+   viewBox="0 0 50 50"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="logo-hackaday.svg"
+   inkscape:export-filename="bandana-logos-test-rev7.jef"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkstitch="http://inkstitch.org/namespace">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#ffffff"
+     borderopacity="0.24705882"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#000000"
+     inkscape:document-units="mm"
+     inkscape:zoom="4"
+     inkscape:cx="141.5"
+     inkscape:cy="96.625"
+     inkscape:window-width="3840"
+     inkscape:window-height="2036"
+     inkscape:window-x="-12"
+     inkscape:window-y="-12"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showgrid="true"
+     inkscape:export-bgcolor="#000000ff">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999999"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata1">
+    <inkstitch:min_stitch_len_mm>0.1</inkstitch:min_stitch_len_mm>
+    <inkstitch:collapse_len_mm>3</inkstitch:collapse_len_mm>
+    <inkstitch:inkstitch_svg_version>3</inkstitch:inkstitch_svg_version>
+  </metadata>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="miter"
+       unit="mm"
+       offset="0.75"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="round"
+       unit="in"
+       offset="0.1875"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <symbol
+       id="inkstitch_ignore_object"
+       transform="scale(0.25)"
+       style="opacity:0.7">
+      <title
+         id="title25366">Ignore object when generating stitch plan</title>
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;vector-effect:none;fill:#fafafa;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:1.06501;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.19504, 3.19504;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 9.2465269,-2.6e-6 c -1.9e-6,5.106729 -4.1398241,9.24655 -9.246553026709,9.24655 C -5.1067554,9.2465474 -9.2465782,5.1067264 -9.2465801,-2.6e-6 c 10e-8,-2.452338 0.9741879,-4.804235 2.7082531,-6.538301 1.7340653,-1.734065 4.0859624,-2.708252 6.538300873291,-2.708252 C 5.106704,-9.2465556 9.2465267,-5.1067326 9.2465269,-2.6e-6 v 0"
+         id="inkstitch_path25368"
+         sodipodi:nodetypes="csssscc" />
+      <path
+         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.365;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+         d="M 5.9670459,-7.182445 -7.5106053,5.8067489 c -0.1726626,0.167055 -0.1205449,0.382287 0.051259,0.540886 0.4472376,0.445359 0.9095461,0.890719 1.44712,1.336078 L 7.8945309,-5.7539019 c -0.444712,-0.4981949 -0.762678,-1.0407509 -1.340795,-1.4922541 -0.129647,-0.1296467 -0.384848,-0.1381312 -0.58669,0.063711 z"
+         id="inkstitch_path31147"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccccc" />
+      <path
+         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.365;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+         d="m -6.3778509,-7.3863915 c -0.4163674,0.3694232 -0.8327348,0.8218035 -1.2491022,1.2906927 L 5.9335939,7.7988319 7.6269529,6.1484419 -5.6213616,-7.4261673 c -0.1943465,-0.1943465 -0.5493765,-0.1905301 -0.7564893,0.039776 z"
+         inkstitch_id="path31147-7"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cccccc"
+         id="path19494" />
+    </symbol>
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect3-2"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="round"
+       unit="in"
+       offset="0.1875"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect1-3"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="miter"
+       unit="mm"
+       offset="0.75"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect1-5"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="miter"
+       unit="mm"
+       offset="0.75"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect1-7"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="miter"
+       unit="mm"
+       offset="0.75"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <inkscape:path-effect
+       effect="offset"
+       id="path-effect1-2"
+       is_visible="true"
+       lpeversion="1.3"
+       linejoin_type="miter"
+       unit="mm"
+       offset="0.75"
+       miter_limit="4"
+       attempt_force_join="false"
+       update_on_knot_move="true" />
+    <symbol
+       id="inkstitch_starting_point"
+       transform="scale(0.25)"
+       style="opacity:0.7">
+      <title
+         id="inkstitch_title9432">Starting point</title>
+      <path
+         id="inkstitch_circle13166-6"
+         d="m 9.2465269,-2.6e-6 c -1.9e-6,5.106729 -4.1398247,9.24655 -9.246554026709,9.24655 C -5.106756,9.2465474 -9.2465782,5.1067264 -9.2465801,-2.6e-6 c 2e-7,-5.10673 4.1398229,-9.246553 9.246552973291,-9.246553 2.452338526709,0 4.804235626709,0.974187 6.538300926709,2.708252 1.7340652,1.734066 2.708253,4.085963 2.7082531,6.538301 0,0 0,0 0,0"
+         style="opacity:1;vector-effect:none;fill:#fafafa;fill-opacity:1;fill-rule:evenodd;stroke:#003399;stroke-width:1.06501;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.19504, 3.19504;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         style="opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.74181;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 6.5728129,0.0035574 c 0,0 -10.4514,6.03412 -10.4514,6.03412 0,0 0,-12.06823 0,-12.06823 0,0 10.4514,6.03411 10.4514,6.03411"
+         id="inkstitch_path4183"
+         inkscape:connector-curvature="0" />
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="logo"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g7"
+       inkscape:label="bottom-left"
+       transform="translate(6.79845,-37.168518)">
+      <path
+         id="path18-4-8"
+         style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+         inkscape:label="bottom-left-preview"
+         d="m 13.889164,64.455027 -1.216463,1.049548 c -0.09259,-0.02519 -0.187008,-0.04391 -0.282153,-0.05633 -1.160387,-0.150868 -2.223257,0.667911 -2.374016,1.828312 -0.031239,0.240864 -0.020589,0.485101 0.03101,0.722436 l 1.345655,-1.177189 1.335319,1.527039 -1.35444,1.184424 c 0.15187,0.05694 0.309935,0.0964 0.470773,0.117305 1.160307,0.150735 2.222736,-0.668008 2.373498,-1.828312 0.02615,-0.201273 0.02357,-0.405202 -0.0083,-0.605648 l 0.992704,-0.856795 c -0.49341,-0.449704 -0.847075,-0.921088 -1.147217,-1.53324 -0.06114,-0.124691 -0.116464,-0.248286 -0.166398,-0.371553 z"
+         inkstitch:angle="310"
+         sodipodi:insensitive="true" />
+      <path
+         id="path4"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="M 13.463822,69.281704 12.61707,68.315502 m -1.243043,1.217944 1.354953,-1.186804 m 0.734842,0.838505 c -0.436342,0.359187 -1.014326,0.544165 -1.619023,0.465605 -0.160838,-0.02091 -0.318902,-0.06037 -0.470772,-0.117306"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:satin_column="True"
+         inkscape:label="bottom-left-1"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="1"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group478"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.89432,56.0676)">
+        <path
+           id="command_connector5197"
+           d="m 44.063098,264.4354 6.766261,-3.19203"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use1982"
+           inkscape:connection-end="#path4"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use1982"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="44.06245"
+           y="264.42642"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         style="vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;stroke-opacity:1;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+         d="m 12.729969,68.678183 0.08853,-1.644898 -2.049206,-0.128625 -0.720805,1.426051"
+         id="path7"
+         transform="translate(-9.89637e-4,-0.331543)"
+         inkscape:label="bottom-left-jaws-travel"
+         inkstitch:satin_column="False"
+         inkstitch:running_stitch_length_mm="4"
+         inkstitch:ties="3" />
+      <path
+         id="path1-8"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 11.393151,66.966011 -0.846752,-0.966202 m -0.498902,1.999361 c -0.051603,-0.237335 -0.062249,-0.481573 -0.03101,-0.722437 0.06613,-0.508977 0.307944,-0.952392 0.65629,-1.276924 m 0.720374,0.822172 -1.345654,1.177189"
+         inkscape:label="bottom-left-2"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group495"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.03183,55.0127)">
+        <path
+           id="command_connector8102"
+           d="m 38.464678,257.97498 3.761966,-6.51394"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use9478"
+           inkscape:connection-end="#path1-8"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use9478"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="38.464031"
+           y="257.966"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         id="path1-3-8"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.232962;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 15.202706,66.508648 -1.5931,-2.090809 m 0.804723,3.046569 -2.003815,-2.286491 m -1.737737,0.82189 c 0.445838,-0.415358 1.06631,-0.636078 1.717725,-0.551388 0.09515,0.01242 0.189563,0.03114 0.282153,0.05633 L 13.889119,64.4552 m 1.313632,1.904741 -0.992705,0.856796 c 0.03193,0.200446 0.03445,0.404374 0.0083,0.605647 -0.0722,0.55568 -0.355023,1.031124 -0.756026,1.361158"
+         inkscape:label="bottom-left-main"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccccccsc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+    </g>
+    <path
+       style="display:inline;vector-effect:non-scaling-stroke;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+       d="m 22.001229,29.191302 5.99757,-8.383761 1.701656,-0.628435 0.628386,-2.067058 1.498682,-0.478012"
+       id="path1-2-2"
+       inkstitch:satin_column="False"
+       inkstitch:running_stitch_length_mm="4"
+       inkstitch:ties="3"
+       inkscape:label="travel-bl-tr"
+       sodipodi:nodetypes="ccccc" />
+    <g
+       id="g7-7-7"
+       inkscape:label="top-right"
+       transform="rotate(180,21.600775,43.583741)">
+      <path
+         id="path18-4-8-6-1"
+         style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+         inkscape:label="top-right-preview"
+         d="m 13.889164,64.455027 -1.216463,1.049548 c -0.09259,-0.02519 -0.187008,-0.04391 -0.282153,-0.05633 -1.160387,-0.150868 -2.223257,0.667911 -2.374016,1.828312 -0.031239,0.240864 -0.020589,0.485101 0.03101,0.722436 l 1.345655,-1.177189 1.335319,1.527039 -1.35444,1.184424 c 0.15187,0.05694 0.309935,0.0964 0.470773,0.117305 1.160307,0.150735 2.222736,-0.668008 2.373498,-1.828312 0.02615,-0.201273 0.02357,-0.405202 -0.0083,-0.605648 l 0.992704,-0.856795 c -0.49341,-0.449704 -0.847075,-0.921088 -1.147217,-1.53324 -0.06114,-0.124691 -0.116464,-0.248286 -0.166398,-0.371553 z"
+         inkstitch:angle="310"
+         sodipodi:insensitive="true" />
+      <path
+         id="path4-3-7"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="M 13.463822,69.281704 12.61707,68.315502 m -1.243043,1.217944 1.354953,-1.186804 m 0.734842,0.838505 c -0.436342,0.359187 -1.014326,0.544165 -1.619023,0.465605 -0.160838,-0.02091 -0.318902,-0.06037 -0.470772,-0.117306"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:satin_column="True"
+         inkscape:label="top-right-1"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group478-6-7"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.89432,56.0676)">
+        <path
+           id="command_connector5197-1-7"
+           d="m 44.063098,264.4354 6.766261,-3.19203"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use1982-5-7"
+           inkscape:connection-end="#path4-3-7"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use1982-5-7"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="44.06245"
+           y="264.42642"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         style="vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;stroke-opacity:1;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+         d="m 12.729969,68.678183 0.08853,-1.644898 -2.049206,-0.128625 -0.720805,1.426051"
+         id="path7-4-3"
+         transform="translate(-9.89637e-4,-0.331543)"
+         inkscape:label="top-right-jaws-travel"
+         inkstitch:satin_column="False"
+         inkstitch:running_stitch_length_mm="4"
+         inkstitch:ties="3" />
+      <path
+         id="path1-8-2-3"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 11.393151,66.966011 -0.846752,-0.966202 m -0.498902,1.999361 c -0.051603,-0.237335 -0.062249,-0.481573 -0.03101,-0.722437 0.06613,-0.508977 0.307944,-0.952392 0.65629,-1.276924 m 0.720374,0.822172 -1.345654,1.177189"
+         inkscape:label="top-right-2"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group495-0-5"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.03183,55.0127)">
+        <path
+           id="command_connector8102-9-9"
+           d="m 38.464678,257.97498 3.761966,-6.51394"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use9478-7-9"
+           inkscape:connection-end="#path1-8-2-3"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use9478-7-9"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="38.464031"
+           y="257.966"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         id="path1-3-8-3-8"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.232962;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 15.202706,66.508648 -1.5931,-2.090809 m 0.804723,3.046569 -2.003815,-2.286491 m -1.737737,0.82189 c 0.445838,-0.415358 1.06631,-0.636078 1.717725,-0.551388 0.09515,0.01242 0.189563,0.03114 0.282153,0.05633 L 13.889119,64.4552 m 1.313632,1.904741 -0.992705,0.856796 c 0.03193,0.200446 0.03445,0.404374 0.0083,0.605647 -0.0722,0.55568 -0.355023,1.031124 -0.756026,1.361158"
+         inkscape:label="top-right-main"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccccccsc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+    </g>
+    <path
+       style="display:inline;vector-effect:non-scaling-stroke;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+       d="m 27.998799,20.807541 c -5.681105,4.711296 -1.122716,6.017627 0.0026,8.369291 l 1.796081,0.791857 0.597525,1.95957 1.432537,0.437705"
+       id="path2-7-5"
+       sodipodi:nodetypes="ccccc"
+       inkstitch:satin_column="False"
+       inkstitch:running_stitch_length_mm="4"
+       inkstitch:ties="3"
+       inkscape:label="travel-tr-br" />
+    <g
+       id="g7-7"
+       inkscape:label="bottom-right"
+       transform="matrix(-1,0,0,1,43.20155,-37.167482)">
+      <path
+         id="path18-4-8-6"
+         style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+         inkscape:label="bottom-right-preview"
+         d="m 13.889164,64.455027 -1.216463,1.049548 c -0.09259,-0.02519 -0.187008,-0.04391 -0.282153,-0.05633 -1.160387,-0.150868 -2.223257,0.667911 -2.374016,1.828312 -0.031239,0.240864 -0.020589,0.485101 0.03101,0.722436 l 1.345655,-1.177189 1.335319,1.527039 -1.35444,1.184424 c 0.15187,0.05694 0.309935,0.0964 0.470773,0.117305 1.160307,0.150735 2.222736,-0.668008 2.373498,-1.828312 0.02615,-0.201273 0.02357,-0.405202 -0.0083,-0.605648 l 0.992704,-0.856795 c -0.49341,-0.449704 -0.847075,-0.921088 -1.147217,-1.53324 -0.06114,-0.124691 -0.116464,-0.248286 -0.166398,-0.371553 z"
+         inkstitch:angle="310"
+         sodipodi:insensitive="true" />
+      <path
+         id="path4-3"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="M 13.463822,69.281704 12.61707,68.315502 m -1.243043,1.217944 1.354953,-1.186804 m 0.734842,0.838505 c -0.436342,0.359187 -1.014326,0.544165 -1.619023,0.465605 -0.160838,-0.02091 -0.318902,-0.06037 -0.470772,-0.117306"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:satin_column="True"
+         inkscape:label="bottom-right-1"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group478-6"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.89432,56.0676)">
+        <path
+           id="command_connector5197-1"
+           d="m 44.063098,264.4354 6.766261,-3.19203"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use1982-5"
+           inkscape:connection-end="#path4-3"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use1982-5"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="44.06245"
+           y="264.42642"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         style="vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;stroke-opacity:1;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+         d="m 12.729969,68.678183 0.08853,-1.644898 -2.049206,-0.128625 -0.720805,1.426051"
+         id="path7-4"
+         transform="translate(-9.89637e-4,-0.331543)"
+         inkscape:label="bottom-right-jaws-travel"
+         inkstitch:satin_column="False"
+         inkstitch:running_stitch_length_mm="4"
+         inkstitch:ties="3" />
+      <path
+         id="path1-8-2"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 11.393151,66.966011 -0.846752,-0.966202 m -0.498902,1.999361 c -0.051603,-0.237335 -0.062249,-0.481573 -0.03101,-0.722437 0.06613,-0.508977 0.307944,-0.952392 0.65629,-1.276924 m 0.720374,0.822172 -1.345654,1.177189"
+         inkscape:label="bottom-right-2"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group495-0"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.03183,55.0127)">
+        <path
+           id="command_connector8102-9"
+           d="m 38.464678,257.97498 3.761966,-6.51394"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use9478-7"
+           inkscape:connection-end="#path1-8-2"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use9478-7"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="38.464031"
+           y="257.966"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         id="path1-3-8-3"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.232962;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 15.202706,66.508648 -1.5931,-2.090809 m 0.804723,3.046569 -2.003815,-2.286491 m -1.737737,0.82189 c 0.445838,-0.415358 1.06631,-0.636078 1.717725,-0.551388 0.09515,0.01242 0.189563,0.03114 0.282153,0.05633 L 13.889119,64.4552 m 1.313632,1.904741 -0.992705,0.856796 c 0.03193,0.200446 0.03445,0.404374 0.0083,0.605647 -0.0722,0.55568 -0.355023,1.031124 -0.756026,1.361158"
+         inkscape:label="bottom-right-main"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccccccsc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+    </g>
+    <path
+       style="vector-effect:non-scaling-stroke;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+       d="m 28.00138,29.176832 -6.000179,-8.368291 -1.834014,-0.703849 -0.487826,-1.91823 -1.506884,-0.551426"
+       id="path3-3-1"
+       inkstitch:satin_column="False"
+       inkstitch:running_stitch_length_mm="4"
+       inkstitch:ties="3"
+       inkscape:label="travel-br-tl"
+       sodipodi:nodetypes="ccccc" />
+    <g
+       id="g7-6"
+       inkscape:label="top-left"
+       transform="matrix(1,0,0,-1,6.79845,87.168482)">
+      <path
+         id="path18-4-8-5"
+         style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+         inkscape:label="top-left-preview"
+         d="m 13.889164,64.455027 -1.216463,1.049548 c -0.09259,-0.02519 -0.187008,-0.04391 -0.282153,-0.05633 -1.160387,-0.150868 -2.223257,0.667911 -2.374016,1.828312 -0.031239,0.240864 -0.020589,0.485101 0.03101,0.722436 l 1.345655,-1.177189 1.335319,1.527039 -1.35444,1.184424 c 0.15187,0.05694 0.309935,0.0964 0.470773,0.117305 1.160307,0.150735 2.222736,-0.668008 2.373498,-1.828312 0.02615,-0.201273 0.02357,-0.405202 -0.0083,-0.605648 l 0.992704,-0.856795 c -0.49341,-0.449704 -0.847075,-0.921088 -1.147217,-1.53324 -0.06114,-0.124691 -0.116464,-0.248286 -0.166398,-0.371553 z"
+         inkstitch:angle="310"
+         sodipodi:insensitive="true" />
+      <path
+         id="path4-7"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="M 13.463822,69.281704 12.61707,68.315502 m -1.243043,1.217944 1.354953,-1.186804 m 0.734842,0.838505 c -0.436342,0.359187 -1.014326,0.544165 -1.619023,0.465605 -0.160838,-0.02091 -0.318902,-0.06037 -0.470772,-0.117306"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:satin_column="True"
+         inkscape:label="top-left-1"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group478-5"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.89432,56.0676)">
+        <path
+           id="command_connector5197-4"
+           d="m 44.063098,264.4354 6.766261,-3.19203"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use1982-1"
+           inkscape:connection-end="#path4-7"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use1982-1"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="44.06245"
+           y="264.42642"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         style="vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.264583;stroke-miterlimit:3.55;stroke-dasharray:none;stroke-opacity:1;-inkscape-stroke:hairline;paint-order:fill markers stroke"
+         d="m 12.729969,68.678183 0.08853,-1.644898 -2.049206,-0.128625 -0.720805,1.426051"
+         id="path7-2"
+         transform="translate(-9.89637e-4,-0.331543)"
+         inkscape:label="top-left-jaws-travel"
+         inkstitch:satin_column="False"
+         inkstitch:running_stitch_length_mm="4"
+         inkstitch:ties="3" />
+      <path
+         id="path1-8-0"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.113861;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 11.393151,66.966011 -0.846752,-0.966202 m -0.498902,1.999361 c -0.051603,-0.237335 -0.062249,-0.481573 -0.03101,-0.722437 0.06613,-0.508977 0.307944,-0.952392 0.65629,-1.276924 m 0.720374,0.822172 -1.345654,1.177189"
+         inkscape:label="top-left-2"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+      <g
+         id="command_group495-01"
+         inkscape:label="Ink/Stitch Command: Starting position"
+         transform="matrix(0.0511433,0,0,0.0511433,8.03183,55.0127)">
+        <path
+           id="command_connector8102-4"
+           d="m 38.464678,257.97498 3.761966,-6.51394"
+           style="display:none;vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:1;stroke-opacity:0.5;-inkscape-stroke:hairline"
+           inkscape:connection-start="#command_use9478-6"
+           inkscape:connection-end="#path1-8-0"
+           inkscape:label="connector"
+           inkscape:connector-type="polyline"
+           inkscape:connector-curvature="0" />
+        <use
+           id="command_use9478-6"
+           xlink:href="#inkstitch_starting_point"
+           height="100%"
+           width="100%"
+           x="38.464031"
+           y="257.966"
+           inkscape:label="command marker" />
+      </g>
+      <path
+         id="path1-3-8-0"
+         style="display:inline;vector-effect:non-scaling-stroke;fill:none;stroke:#ffffff;stroke-width:0.232962;stroke-linecap:round;stroke-opacity:1;-inkscape-stroke:hairline"
+         d="m 15.202706,66.508648 -1.5931,-2.090809 m 0.804723,3.046569 -2.003815,-2.286491 m -1.737737,0.82189 c 0.445838,-0.415358 1.06631,-0.636078 1.717725,-0.551388 0.09515,0.01242 0.189563,0.03114 0.282153,0.05633 L 13.889119,64.4552 m 1.313632,1.904741 -0.992705,0.856796 c 0.03193,0.200446 0.03445,0.404374 0.0083,0.605647 -0.0722,0.55568 -0.355023,1.031124 -0.756026,1.361158"
+         inkscape:label="top-left-main"
+         inkstitch:satin_column="True"
+         inkstitch:start_at_nearest_point="False"
+         inkstitch:end_at_nearest_point="True"
+         inkstitch:reverse_rails="automatic"
+         inkstitch:contour_underlay="False"
+         inkstitch:contour_underlay_inset_mm=""
+         inkstitch:ties="3"
+         sodipodi:nodetypes="ccccccccccsc"
+         inkstitch:pull_compensation_mm="0.5"
+         inkstitch:zigzag_spacing_mm="0.36" />
+    </g>
+    <path
+       id="path16-7-4"
+       style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+       inkscape:label="top right"
+       d="m 24.25804,54.694899 a 2.1186093,2.1186093 0 0 0 -2.097546,1.845365 2.1186093,2.1186093 0 0 0 0.0088,0.605648 l -1.237651,1.068152 c 0.568907,0.439286 1.049366,1.020654 1.399398,1.717725 0.01317,0.02622 0.02657,0.05263 0.03927,0.07906 l 1.336353,-1.152902 a 2.1186093,2.1186093 0 0 0 0.281636,0.05633 2.1186093,2.1186093 0 0 0 2.374016,-1.827796 2.1186093,2.1186093 0 0 0 -0.03049,-0.722953 l -1.345655,1.177189 -1.335319,-1.526522 1.35444,-1.184424 a 2.1186093,2.1186093 0 0 0 -0.470256,-0.117305 2.1186093,2.1186093 0 0 0 -0.276986,-0.01757 z"
+       inkstitch:angle="310"
+       transform="translate(50.0179,-24.6655)" />
+    <path
+       id="path9-1-2-7-1-7"
+       style="display:none;vector-effect:non-scaling-stroke;fill:#ffffff;stroke:none;stroke-width:0.0988129;stroke-linecap:round;-inkscape-stroke:hairline"
+       inkscape:label="top-left"
+       d="m 12.118213,54.668544 a 2.1186093,2.1186093 0 0 0 -0.712618,0.123507 l 1.341003,1.182356 -1.342037,1.521355 -1.349271,-1.190625 A 2.1186093,2.1186093 0 0 0 10,56.787278 a 2.1186093,2.1186093 0 0 0 2.118217,2.118217 2.1186093,2.1186093 0 0 0 0.599963,-0.08682 l 1.32085,1.181324 c 0.343184,-0.711956 0.84019,-1.329471 1.443839,-1.794723 l -1.265555,-1.131197 a 2.1186093,2.1186093 0 0 0 0.01964,-0.286804 2.1186093,2.1186093 0 0 0 -2.118734,-2.118734 z"
+       inkstitch:angle="50"
+       transform="translate(50.0179,-24.6655)" />
+    <path
+       id="path11-9-1"
+       style="display:inline;fill:#ffffff;stroke:none;stroke-width:0.071187"
+       d="m 24.855769,20.863361 c -0.213151,0.0085 -0.429124,0.03492 -0.645438,0.08062 -1.426835,0.301264 -2.603947,1.497302 -3.001884,3.049943 -0.109031,0.425412 -0.145647,0.72956 -0.146245,1.214913 -8.57e-4,0.813782 0.139756,1.453614 0.466122,2.119251 0.266973,0.544503 0.589908,0.968117 1.041797,1.367358 l 0.137459,0.12144 -0.02739,0.07855 c -0.04104,0.116348 -0.05607,0.477932 -0.03256,0.604614 0.05657,0.304836 0.267252,0.687445 0.548804,0.766362 0.144548,0.04052 0.408154,0.02722 0.551387,-0.02739 0.199084,-0.07582 0.388396,-0.136943 0.447002,-0.3545 l 0.02274,-0.08475 0.02635,0.102836 c 0.09373,0.362387 0.465347,0.432655 0.876432,0.375687 0.385318,-0.0534 0.647605,-0.195298 0.658875,-0.590661 9.43e-4,-0.02804 0.0017,-0.04397 0.0031,-0.04651 v -5.17e-4 h 5.16e-4 v 5.17e-4 c 0.0024,0.0047 0.0067,0.03753 0.0124,0.102836 0.04048,0.462032 0.424384,0.601003 0.901753,0.534851 0.177299,-0.02456 0.320098,-0.155775 0.43615,-0.271818 0.210847,-0.210852 0.278362,-0.79038 0.170015,-1.098641 l -0.03514,-0.09922 0.113171,-0.08888 c 0.14814,-0.116386 0.420894,-0.393534 0.573609,-0.582393 0.534271,-0.660721 0.87595,-1.502404 0.965832,-2.380217 0.0285,-0.278441 0.02461,-0.838836 -0.0078,-1.114144 -0.06552,-0.558257 -0.21696,-1.074664 -0.452686,-1.544092 -0.733268,-1.460263 -2.110912,-2.294938 -3.603914,-2.236039 z m 1.774052,3.202389 c 0.185051,-0.0011 0.408082,0.02098 0.564823,0.104903 0.05964,0.0319 0.180628,0.130105 0.269235,0.218074 0.391986,0.389098 0.504401,0.72549 0.417028,1.24902 -0.05976,0.358082 -0.203884,0.581988 -0.503328,0.783415 -0.06435,0.04323 -0.127675,0.07906 -0.141077,0.07906 -0.04748,0 -0.07657,-0.06458 -0.08837,-0.196887 -0.01249,-0.139971 -0.06856,-0.297506 -0.129708,-0.365352 -0.04944,-0.05485 -0.442801,-0.249395 -0.674894,-0.333313 -0.241669,-0.08738 -0.571469,-0.30086 -0.664043,-0.429948 -0.08784,-0.122491 -0.142028,-0.283327 -0.123506,-0.367936 0.0209,-0.09545 0.144775,-0.27986 0.289388,-0.430465 0.202155,-0.210518 0.476024,-0.308517 0.784448,-0.310575 z m -3.212724,0.01964 c 0.123599,0.0037 0.266593,0.0313 0.433566,0.109037 0.226337,0.10534 0.542484,0.467692 0.56689,0.649573 0.03659,0.272693 -0.277123,0.583752 -0.77463,0.767912 -0.319442,0.118247 -0.612997,0.270458 -0.669726,0.347265 -0.06973,0.09441 -0.11989,0.231674 -0.11989,0.329179 0,0.04503 -0.0089,0.105875 -0.02015,0.135392 -0.014,0.03684 -0.03616,0.05374 -0.07028,0.05374 -0.06984,0 -0.311413,-0.1887 -0.42323,-0.330729 -0.119469,-0.151755 -0.171288,-0.290732 -0.213941,-0.574642 -0.05824,-0.38759 0.008,-0.648895 0.242363,-0.958598 0.214262,-0.283038 0.419801,-0.429236 0.699182,-0.494027 0.0978,-0.02265 0.226251,-0.03777 0.349849,-0.03411 z m 1.595769,2.014864 c 0.333817,0 1.17113,1.786971 0.579809,1.786971 -0.311452,0 -0.276625,-0.219625 -0.567924,-0.219625 -0.291301,0 -0.324058,0.23151 -0.575159,0.23151 -0.588795,0 0.229459,-1.798856 0.563274,-1.798856 z"
+       inkscape:label="skull"
+       inkstitch:max_stitch_length_mm="5"
+       inkstitch:row_spacing_mm="0.23" />
+  </g>
+</svg>
