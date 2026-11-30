@@ -50,6 +50,7 @@ For general info on digitizing and embroidering, check out my ["Bytes to bobbins
 4. Cut out the design if needed:
     * Along embroidered border in the full-size digitized file;
     * Area with allowances (along the dashed border) if you used the paper template.
+
     Remove the stabilizer from non-embroidered areas.
 5. Fold seam allowances inwards, use wonder tape to keep them in place. While the pattern is drafted for 3/16th inch allowances, it's more important to keep the width consistent along the whole edge - this preserves the bandana shape.
     <p align="center">
