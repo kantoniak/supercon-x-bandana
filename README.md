@@ -1,6 +1,6 @@
 # Supercon X Bandanas
 
-This repo provides instructions on how to make commemorative bandanas for the cute llama found in the Hackaday Supercon swag bags. It includes Ink/Stitch files with digitized designs. See *Releases* for ready-to-use outputs for popular machines.
+This repo provides instructions on how to make commemorative bandanas for the cute llama found in the [Hackaday Supercon X](https://hackaday.com/tag/2026-hackaday-supercon/) swag bags. It includes [Ink/Stitch](https://inkstitch.org/) files with digitized designs. See [*Releases*](https://github.com/kantoniak/supercon-x-bandana/releases/) for ready-to-use outputs for popular machines.
 
 <p align="center">
   <a href="readme/preview-supercon.jpg">
